@@ -1,0 +1,6 @@
+numpy>=2.0        # vectorised array maths: prices for many strikes/paths at once
+scipy>=1.11       # normal CDF (scipy.special.ndtr), Brent root-finding for implied vol
+pandas>=2.0       # tabular results: trade logs, experiment tables
+matplotlib>=3.8   # static PNG charts and the GitHub GIF
+pytest>=8.0       # automated tests
+statsmodels>=0.14 # HAC / paired-difference statistics for strategy comparisons

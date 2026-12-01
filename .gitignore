@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# secrets
+.env
+*.key
+
+# Large generated outputs (keep curated figures only; see README)
+results/raw/
+*.npz
+
+# OS
+.DS_Store
+
+# private study notes (kept locally, not published)
+LEARNING_GUIDE.md
+PROGRESS.md
+INTERVIEW_PREP.md
+INTERVIEW_NOTES.md
