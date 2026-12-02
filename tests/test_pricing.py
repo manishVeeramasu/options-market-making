@@ -1,4 +1,4 @@
-"""Tests for pricing.py, block 1: the BSM price."""
+"""Tests for pricing.py: BSM prices, Greeks and implied volatility."""
 
 import numpy as np
 import pytest

@@ -18,8 +18,3 @@ results/raw/
 # OS
 .DS_Store
 
-# private study notes (kept locally, not published)
-LEARNING_GUIDE.md
-PROGRESS.md
-INTERVIEW_PREP.md
-INTERVIEW_NOTES.md
